@@ -5,7 +5,7 @@
   "fuente_modelo": "https://www.instagram.com/p/DfVwAlupSkt/ (@ojeancarlo.s)",
   "proyecto_origen": "",
   "slides": 8,
-  "nota": "Fondo blanco, tu avatar + nombre + @, una frase grande por slide. CTA TALLER en el último. Caption corto.",
+  "nota": "Fondo blanco, avatar + nombre + @ arriba a la izquierda, texto Inter 50px. Ajustes fijos (ver 'ajustes_fijos'). Se aplica SIEMPRE que pidan replicar algo 'tipo tweet'.",
   "adn": {
     "fuente": "https://www.instagram.com/p/DfVwAlupSkt/ (@ojeancarlo.s)",
     "slides": 8,
@@ -17,10 +17,10 @@
       "usuario": "#536471"
     },
     "tipografias": {
-      "todo": "Inter 400/600/700"
+      "todo": "Inter 400 50px (texto), 600 40px (nombre), 34px (@)"
     },
     "narrativa": {
-      "estructura": "1 frase por slide estilo tweet: avatar redondo + nombre + @usuario + frase grande. Último slide con CTA en negrita.",
+      "estructura": "1 idea por slide: avatar + nombre + @ arriba, texto 50px debajo. Variante 'No X ↓ Y' con la respuesta en negrita. Cierre con CTA de valor.",
       "por_que_funciona": [
         "Se lee en 2 segundos",
         "Parece opinión personal, no anuncio",
@@ -30,5 +30,22 @@
     "como_replicar": "Cambia la lista tw en carrusel.html (o el texto de cada <p class=x>) y la foto foto/avatar.png."
   },
   "rendimiento": [],
-  "incluido": true
+  "incluido": true,
+  "ajustes_fijos": {
+    "aplica_cuando": "Siempre que la persona pida replicar un post/carrusel/meme 'tipo tweet'. Estos ajustes mandan sobre los del post original.",
+    "lienzo": "1080x1350 renderizado a 2x = 2160x2700, fondo #ffffff",
+    "bloque": ".t left:94px right:80px top:405px (fijo, no centrado verticalmente). En memes con imagen: top:150px",
+    "cabecera": "avatar 134px redondo, gap 26px, margin-bottom 50px; nombre Inter 600 40px #2c3640; @ Inter 34px #536471",
+    "texto": "Inter 400 50px, line-height 1.22, letter-spacing -1px, color #0f1419",
+    "negrita": "Títulos y frases en regular. Solo la respuesta/remate va en 700",
+    "flecha": "Formato 'No X ↓ Y': flecha ↓ 48px #536471, margin 14px 0 14px 4px; la línea Y en negrita",
+    "meme_con_imagen": "Imagen debajo del texto, ancho 892px (left 94px), alto ~660px, object-fit cover, ~40px de aire bajo el texto",
+    "prohibido": [
+      "Línea 'Sígueme' o firma al pie",
+      "Palabras huérfanas (una palabra sola en una línea): rompe líneas a mano con <br> y revisa",
+      "Texto en 67px u otros tamaños grandes",
+      "Hashtags en el caption"
+    ],
+    "cta": "De valor: 'cuéntame de qué es tu negocio y te doy ideas', no palabras clave tipo TALLER"
+  }
 }

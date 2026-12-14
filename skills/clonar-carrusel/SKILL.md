@@ -20,6 +20,8 @@ El flujo toma un carrusel que ya funcionó y lo convierte en uno propio: misma e
 
 **La skill trae 11 estilos incluidos** (carpeta `estilos/` de la skill), además de los que cada persona guarde en `carruseles/estilos/`. `estilos.py listar` y `catalogo` muestran los dos. Si la persona pide un carrusel sin link, mándale el catálogo visual y pregúntale si quiere uno de esos estilos o modelar un carrusel nuevo desde un link.
 
+**Formato "tipo tweet" (regla fija):** cuando pidan replicar o clonar algo "tipo tweet" (carrusel, post o meme), usa SIEMPRE los `ajustes_fijos` de `estilos/frases-tipo-tweet/estilo.json` y su `plantilla.html`, aunque el original tenga otros tamaños: texto Inter 400 50px, interlineado 1.22, bloque en top 405px y left 94px, avatar de 134px, nombre en 40px/600, @ en 34px, sin línea "Sígueme", solo el remate en negrita y sin palabras huérfanas.
+
 Los estilos incluidos son ejemplos de @jheitrujillob: al usarlos, cambia siempre el @, el nombre, la foto, la palabra del CTA y la oferta por los de la persona. Si la persona no es Jhei, nunca le entregues un carrusel con sus datos.
 
 ## Paso 0: entrevista
