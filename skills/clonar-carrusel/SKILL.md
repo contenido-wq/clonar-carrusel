@@ -22,6 +22,8 @@ El flujo toma un carrusel que ya funcionó y lo convierte en uno propio: misma e
 
 **Formato "tipo tweet" (regla fija):** cuando pidan replicar o clonar algo "tipo tweet" (carrusel, post o meme), usa SIEMPRE los `ajustes_fijos` de `estilos/frases-tipo-tweet/estilo.json` y su `plantilla.html`, aunque el original tenga otros tamaños: texto Inter 400 50px, interlineado 1.22, bloque en top 405px y left 94px, avatar de 134px, nombre en 40px/600, @ en 34px, sin línea "Sígueme", solo el remate en negrita y sin palabras huérfanas.
 
+**Variante "tweet seleccionado":** si piden el estilo de tweet con el texto resaltado/seleccionado (nombre en MAYÚSCULAS con palomita azul y la frase con fondo azul claro y manijas azules), usa `estilos/tweet-seleccionado/plantilla.html` y sus `ajustes_fijos` (texto Inter 48px, avatar 113px, bloque centrado). La palomita de verificado va solo si la cuenta está verificada.
+
 Los estilos incluidos son ejemplos de @jheitrujillob: al usarlos, cambia siempre el @, el nombre, la foto, la palabra del CTA y la oferta por los de la persona. Si la persona no es Jhei, nunca le entregues un carrusel con sus datos.
 
 ## Paso 0: entrevista

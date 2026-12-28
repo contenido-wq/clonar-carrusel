@@ -1,0 +1,19 @@
+{
+  "nombre": "Tweet seleccionado",
+  "id": "tweet-seleccionado",
+  "creado": "2026-12-28",
+  "fuente_modelo": "Captura de @daniivelezz1 (tweet con el texto seleccionado)",
+  "slides": 1,
+  "nota": "Variante del tipo tweet: nombre en MAYÚSCULAS y negrita con palomita azul, @ en gris, y la frase resaltada como texto seleccionado en el celular (fondo azul claro + manijas azules al inicio y al final). Úsalo cuando pidan 'tipo tweet seleccionado' o 'el estilo de Dani Vélez'.",
+  "ajustes_fijos": {
+    "lienzo": "1080x1350 renderizado a 2x = 2160x2700, fondo #ffffff",
+    "bloque": ".t left:69px right:64px, centrado vertical (top=(1350-alto)/2)",
+    "cabecera": "avatar 113px redondo, gap 22px, margin-bottom 56px; nombre Inter 800 40px MAYÚSCULAS #111 + palomita azul #1d9bf0 32px; @ Inter 35px #536471",
+    "texto": "Inter 400 48px, line-height 1.24, letter-spacing -0.6px, #111",
+    "seleccion": "fondo rgba(52,120,246,.2) en toda la frase; manijas #2f6fe4: barra 5px de alto de línea + círculo 42px (arriba al inicio, abajo al final). Las manijas se calculan solas con el script.",
+    "verificado": "La palomita azul va solo si la cuenta está verificada. Si no, borrar el <svg> del nombre.",
+    "reglas": "Sin hashtags, sin firma extra, sin palabras huérfanas en la última línea."
+  },
+  "como_replicar": "Copia plantilla.html, cambia nombre, @, foto/avatar.png y el texto dentro de <span class=\"sel\">. Renderiza con render.js (2x).",
+  "incluido": true
+}

@@ -1,0 +1,28 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Tweet seleccionado</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;800&display=swap" rel="stylesheet">
+<style>*{margin:0;padding:0;box-sizing:border-box}
+body{background:#777;display:flex;flex-direction:column;gap:40px;align-items:center;padding:40px 0}
+.slide{position:relative;width:1080px;height:1350px;background:#fff;font-family:'Inter',sans-serif;color:#111;overflow:hidden}
+.t{position:absolute;left:69px;right:64px}
+.u{display:flex;align-items:center;gap:22px;margin-bottom:56px}
+.u img{width:113px;height:113px;border-radius:50%;object-fit:cover}
+.u b{display:flex;align-items:center;gap:10px;font-weight:800;font-size:40px;letter-spacing:-.4px;text-transform:uppercase;color:#111}
+.u b svg{width:32px;height:32px}
+.u span{display:block;font-size:35px;color:#536471;margin-top:4px}
+.x{position:relative;font-size:48px;line-height:1.24;letter-spacing:-.6px;color:#111}
+.x .sel{background:rgba(52,120,246,.2);box-decoration-break:clone;-webkit-box-decoration-break:clone;padding:1px 0}
+.hd{position:absolute;width:5px;background:#2f6fe4;border-radius:3px}
+.hd:after{content:"";position:absolute;left:50%;width:42px;height:42px;margin-left:-21px;border-radius:50%;background:#2f6fe4;box-shadow:0 2px 6px rgba(0,0,0,.18)}
+.hd.a:after{top:-34px}.hd.b:after{bottom:-34px}
+</style></head><body>
+<!-- SLIDES: cambia NOMBRE, USUARIO, FOTO y el texto dentro de .sel -->
+<section class="slide"><div class="t"><div class="u"><img src="foto/avatar.png"><div><b>TU NOMBRE<svg viewBox="0 0 40 40"><path fill="#1d9bf0" d="M20 1.5l4.3 3.2 5.3-.6 2.1 4.9 4.9 2.1-.6 5.3 3.2 4.3-3.2 4.3.6 5.3-4.9 2.1-2.1 4.9-5.3-.6L20 38.5l-4.3-3.2-5.3.6-2.1-4.9-4.9-2.1.6-5.3L.8 20l3.2-4.3-.6-5.3 4.9-2.1 2.1-4.9 5.3.6z"/><path d="M12.5 20.5l5 5 10-10.5" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg></b><span>@tuusuario</span></div></div><p class="x"><span class="sel">Tu frase va aquí, resaltada como si alguien la acabara de seleccionar en el celular.</span></p></div></section>
+<script>
+document.fonts.ready.then(()=>{document.querySelectorAll('.slide').forEach(s=>{
+ const t=s.querySelector('.t');t.style.top=Math.round((1350-t.offsetHeight)/2)+'px';
+ const x=s.querySelector('.x'),sel=s.querySelector('.sel'),r=sel.getClientRects(),xb=x.getBoundingClientRect();
+ if(!r.length)return;const f=r[0],l=r[r.length-1];
+ const a=document.createElement('i');a.className='hd a';a.style.left=(f.left-xb.left-3)+'px';a.style.top=(f.top-xb.top)+'px';a.style.height=f.height+'px';x.appendChild(a);
+ const b=document.createElement('i');b.className='hd b';b.style.left=(l.right-xb.left-2)+'px';b.style.top=(l.top-xb.top)+'px';b.style.height=l.height+'px';x.appendChild(b);
+});});
+</script></body></html>
